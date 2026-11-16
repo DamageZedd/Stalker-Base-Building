@@ -9,11 +9,23 @@
 
 ![Version](https://img.shields.io/badge/version-v1.0.0-e0a43c?style=for-the-badge) ![Author](https://img.shields.io/badge/by-Damage__Zedd-8fae5a?style=for-the-badge) ![Game](https://img.shields.io/badge/S.T.A.L.K.E.R.-Anomaly%201.5.3-555555?style=for-the-badge)
 
+**[Latest Release](https://github.com/DamageZedd/Stalker-Base-Building/releases/latest)** · **[Homestead](https://github.com/DamageZedd/Homestead-Stalker-Settlement-Builder)** · **[Changelog](CHANGELOG.md)**
+
 </div>
 
-Stalker Base Building is the building system of [Homestead (Stalker Settlement Builder)](https://github.com/DamageZedd/Homestead-Stalker-Settlement-Builder) as a mod of its own: no settlers, jobs or PDA, just building.
+> ⚠️ **ALREADY PLAYING HOMESTEAD?**
+> You don't need this mod. Homestead includes the same building system. Install one or the other, not both.
 
-> **Already playing Homestead?** You don't need this mod. Homestead includes the same building system. Install one or the other, not both.
+Stalker Base Building is the building system of Homestead (Stalker Settlement Builder) as a mod of its own: no settlers, jobs or PDA, just building. Craft foundations, walls, floors, stairs and roofs at a workbench, snap them together on one grid, and build real houses anywhere in the Zone.
+
+---
+
+## 🆕 New in v1.0.0
+
+### 🧱 First Release
+The building system of Homestead v1.4.4 as a standalone mod: 24 building pieces with their workbench recipes, snapping, the placement hologram, frozen pieces with solid colliders, and its own MCM page.
+
+---
 
 ## 🧱 Building Pieces
 
@@ -24,6 +36,11 @@ Stalker Base Building is the building system of [Homestead (Stalker Settlement B
 - **Walls**: plank wall with window, wall with loophole, wide doorway, low wall, gable wall, support post
 - **Stairs**: straight, L-shaped (both ways), U-shaped, spiral, ramp
 - **Roofs**: flat, sloped, outer corner (hip), inner corner (valley), pyramid, triangular, all in rusted tin
+
+<p align="center"><img src="https://raw.githubusercontent.com/DamageZedd/Homestead-Stalker-Settlement-Builder/main/docs/images/collage_walls.jpg" alt="Walls, doorways and support post" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/DamageZedd/Homestead-Stalker-Settlement-Builder/main/docs/images/collage_floors.jpg" alt="Foundations and floors" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/DamageZedd/Homestead-Stalker-Settlement-Builder/main/docs/images/collage_stairs.jpg" alt="Stairs and ramp" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/DamageZedd/Homestead-Stalker-Settlement-Builder/main/docs/images/collage_roofs.jpg" alt="Tin roofs" width="100%"></p>
 
 ## 🎯 Snapping & Hologram
 
