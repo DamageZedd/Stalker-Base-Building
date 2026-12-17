@@ -7,7 +7,7 @@
 
 *Build real houses in the Zone: foundations, walls, floors, stairs and roofs that snap together.*
 
-![Version](https://img.shields.io/badge/version-v1.0.0-e0a43c?style=for-the-badge) ![Author](https://img.shields.io/badge/by-Damage__Zedd-8fae5a?style=for-the-badge) ![Game](https://img.shields.io/badge/S.T.A.L.K.E.R.-Anomaly%201.5.3-555555?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-v1.0.1-e0a43c?style=for-the-badge) ![Author](https://img.shields.io/badge/by-Damage__Zedd-8fae5a?style=for-the-badge) ![Game](https://img.shields.io/badge/S.T.A.L.K.E.R.-Anomaly%201.5.3-555555?style=for-the-badge)
 
 **[Latest Release](https://github.com/DamageZedd/Stalker-Base-Building/releases/latest)** · **[Homestead](https://github.com/DamageZedd/Homestead-Stalker-Settlement-Builder)** · **[Changelog](CHANGELOG.md)**
 
@@ -20,7 +20,14 @@ Stalker Base Building is the building system of Homestead (Stalker Settlement Bu
 
 ---
 
-## 🆕 New in v1.0.0
+## 🆕 New in v1.0.1
+
+### 🧊 Placement Hologram Fix
+With the newer modded exes, the placement hologram became a real physics object: it fell into the world and collided with it while you placed furniture, and pieces with many collision shapes (gun racks) dropped the game to a few FPS. The hologram is now frozen, takes no contacts and is ignored by placement rays and the camera, so it is only a picture again. Older exes are unaffected. If you turned the hologram off in MCM because of this, you can turn it back on.
+
+---
+
+## 📦 Previous in v1.0.0
 
 ### 🧱 First Release
 The building system of Homestead v1.4.4 as a standalone mod: 24 building pieces with their workbench recipes, snapping, the placement hologram, frozen pieces with solid colliders, and its own MCM page.
